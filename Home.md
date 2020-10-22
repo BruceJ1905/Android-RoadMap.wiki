@@ -45,7 +45,35 @@ ViewGroup --  onMeasure  onLayout
 View -- onDraw
 Animation
 
+##Android 架构architecture
+MVC，MVP， MVVM
+### jetpack
+Room数据库技术；
+Hilt依赖注入；
+ViewModel &lifecycle
+paging；
+binding；
+### codelib；
 
+##流式编程技术
+RxJava
+
+
+##Kotlin
+协程： 优雅的线程切换框架。彻底规避了callback的臃肿写法，直观高效
+
+##编译打包CI
+jenkins
+prafana
+
+##性能  APM
+内存；
+帧率；
+cpu消耗；
+crash与ANR
+指标监控平台  ： 
+
+  
   
 
 
