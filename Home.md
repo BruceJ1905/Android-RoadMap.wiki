@@ -1,0 +1,29 @@
+Welcome to the Android-RoadMap wiki!
+
+Native - http框架
+1. okhttp ： 使用最广的http框架   核心是拦截器串起来的命令模式请求，层层处理request和response。    
+2. retrofit  ： 基于okhttp其上的封装库。   借助动态代理技术，进行封装设计的易用网络库。
+3. volley  ：  缓存线程；网络线程； 核心是其dispatcher。 适用于简单请求场景。
+
+
+Native - ImagLoader框架  
+提供图片加载到图片控件或者Bitmap的基础功能实现；封装了图片请求， 解析， 缓存， bitmap管理 等一系列实现细节，对外仅仅暴露出简单的使用接口。
+1. fresco ： drawee管道机制和controller， 处理图片上功能比较强大， 支持描边；形状定义；中间态占位等常规app开发所需的基础功能。
+2. glide ： 带有生命周期管理的功能。
+3. picasso 。 还没用过
+4. Imageloader。   早期的图片库， 应用也很广泛，源码很小，仅仅有基础的功能实现。
+
+
+跨平台技术：
+优点更新迅速；
+缺点渲染依赖网络；并且体验和原生有差距，不过随着技术逐渐完善，渐渐已经可以匹配原生的效率和体验； 调用native-api时（如相机，mic-phone）需要桥接。
+
+1. RN facebook出品。 javascript写页面， 然后分别在ios和android平台使用不同的中间层，用来交互Native， 核心是一个语言翻译，底层实现依然依靠原生
+2. weex  阿里出品      没用过。
+3. flutter     18年google推出的跨平台框架。   从渲染引擎层面开始，engine层， dart层， 控件层， app层； 更接近于原生的性能。支持与原生混合编译
+4. hybrid框架  比较早期的跨平台技术， 比较难用。  没用过。
+5. web -js 交互   其实严格来讲不算跨平台技术。   scheme匹配；javaInterface；loadUrl等技术实现h5与native的逻辑交互。
+
+
+组件化技术：
+
