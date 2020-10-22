@@ -35,17 +35,17 @@ Welcome to the Android-RoadMap wiki!
 方案： DroidPlugin， 360Plugin等等， 阿里的等等。
 和普通方案相比会有一些限制：   如task管理；
 
-##热修复方案
+## 热修复方案
 微信tinker   
 美团robus 
 阿里
 
-##自定义控件与动画
+## 自定义控件与动画
 ViewGroup --  onMeasure  onLayout
 View -- onDraw
 Animation
 
-##Android 架构architecture
+## Android 架构architecture
 MVC，MVP， MVVM
 ### jetpack
 Room数据库技术；
@@ -55,18 +55,18 @@ paging；
 binding；
 ### codelib；
 
-##流式编程技术
+## 流式编程技术
 RxJava
 
 
-##Kotlin
+## Kotlin
 协程： 优雅的线程切换框架。彻底规避了callback的臃肿写法，直观高效
 
-##编译打包CI
+## 编译打包CI
 jenkins
 prafana
 
-##性能  APM
+## 性能  APM
 内存；
 帧率；
 cpu消耗；
