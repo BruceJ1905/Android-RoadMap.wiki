@@ -1,12 +1,12 @@
 Welcome to the Android-RoadMap wiki!
 
-Native - http框架
+## Native - http框架
 1. okhttp ： 使用最广的http框架   核心是拦截器串起来的命令模式请求，层层处理request和response。    
 2. retrofit  ： 基于okhttp其上的封装库。   借助动态代理技术，进行封装设计的易用网络库。
 3. volley  ：  缓存线程；网络线程； 核心是其dispatcher。 适用于简单请求场景。
 
 
-Native - ImagLoader框架  
+## Native - ImagLoader框架  
 提供图片加载到图片控件或者Bitmap的基础功能实现；封装了图片请求， 解析， 缓存， bitmap管理 等一系列实现细节，对外仅仅暴露出简单的使用接口。
 1. fresco ： drawee管道机制和controller， 处理图片上功能比较强大， 支持描边；形状定义；中间态占位等常规app开发所需的基础功能。
 2. glide ： 带有生命周期管理的功能。
@@ -14,7 +14,7 @@ Native - ImagLoader框架
 4. Imageloader。   早期的图片库， 应用也很广泛，源码很小，仅仅有基础的功能实现。
 
 
-跨平台技术：
+## 跨平台技术：
 优点更新迅速；
 缺点渲染依赖网络；并且体验和原生有差距，不过随着技术逐渐完善，渐渐已经可以匹配原生的效率和体验； 调用native-api时（如相机，mic-phone）需要桥接。
 
@@ -25,5 +25,27 @@ Native - ImagLoader框架
 5. web -js 交互   其实严格来讲不算跨平台技术。   scheme匹配；javaInterface；loadUrl等技术实现h5与native的逻辑交互。
 
 
-组件化技术：
+## 组件化技术：
+分module技术。 最大的特点就是module依赖隔离。无依赖关系的module间隔离调用，减小耦合。需要解决的是隔离组件间的调用和跳转关系。
+这一块比较成熟的有阿里的Arouter。 通过注解处理技术来生成路由表； 按照root--group--node的方式来组织navigation，provider和interceptor。并提供参数自动装配。
+
+##插件化技术：
+早些年比较火的概念。 并非google官方提供的技术，而是通过一些策略绕开Android系统级别的检查，达到加载和运行未安装的dex目的。
+原理： 实现方案和限制各有不同；  基本会分为dex load ， 资源load， 以及conflict处理等部分。  
+方案： DroidPlugin， 360Plugin等等， 阿里的等等。
+和普通方案相比会有一些限制：   如task管理；
+
+##热修复方案
+微信tinker   
+美团robus 
+阿里
+
+##自定义控件与动画
+ViewGroup --  onMeasure  onLayout
+View -- onDraw
+Animation
+
+
+  
+
 
