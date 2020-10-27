@@ -1,5 +1,9 @@
 Welcome to the Android-RoadMap wiki!
 
+## 大厂开源库
+https://github.com/Tencent
+https://github.com/Tencent/MMKV  轻量化键值对存储
+
 ## Native - http框架
 1. okhttp ： 使用最广的http框架   核心是拦截器串起来的命令模式请求，层层处理request和response。    
 2. retrofit  ： 基于okhttp其上的封装库。   借助动态代理技术，进行封装设计的易用网络库。
