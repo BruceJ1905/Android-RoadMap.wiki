@@ -2,7 +2,8 @@ Welcome to the Android-RoadMap wiki!
 
 ## 大厂开源库
 https://github.com/Tencent
-https://github.com/Tencent/MMKV  轻量化键值对存储
+ https://github.com/alibaba
+ https://github.com/Tencent/MMKV  轻量化键值对存储
 
 ## Native - http框架
 1. okhttp ： 使用最广的http框架   核心是拦截器串起来的命令模式请求，层层处理request和response。    
