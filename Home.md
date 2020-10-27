@@ -7,6 +7,9 @@ https://github.com/alibaba
 
 https://github.com/didi
 
+https://github.com/meituan
+
+
  https://github.com/Tencent/MMKV  轻量化键值对存储
 
 ## Native - http框架
