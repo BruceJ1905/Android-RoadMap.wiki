@@ -15,7 +15,7 @@ https://github.com/Tencent/MMKV  轻量化键值对存储
 ## android架构实践
 mvp， mvp2， mvp, mvvm, mvrx
 命令式，响应式
-redux，
+redux，  flux
 
 ## Native - http框架
 1. okhttp ： 使用最广的http框架   核心是拦截器串起来的命令模式请求，层层处理request和response。    
